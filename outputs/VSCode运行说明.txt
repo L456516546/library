@@ -1,0 +1,20 @@
+图书馆借阅管理系统：VS Code 运行说明（Windows + MinGW-w64）
+
+1. 安装 MinGW-w64，并确认终端命令 `g++ --version` 能正常显示版本。
+2. 在 VS Code 中选择“文件 -> 打开文件夹”，打开包含本说明和全部代码文件的文件夹。
+3. 打开“终端 -> 新建终端”，确认终端当前目录就是代码所在文件夹。
+4. 编译：
+   g++ -std=c++17 -Wall -Wextra -pedantic main.cpp Person.cpp Book.cpp LibrarySystem.cpp -o LibrarySystem.exe
+5. 运行：
+   .\LibrarySystem.exe
+   如果使用 Git Bash，可运行 ./LibrarySystem.exe
+6. 程序首次运行会建立演示图书与演示用户。library_data.txt 会写入当前终端目录。借阅人编号：
+   学生：5120256638
+   教师：T001
+7. 菜单 7 可按用户编号查看当前未归还的图书记录；菜单 8、9 可修改图书或用户资料；
+   菜单 10、11 可按关键词查询图书或用户。编号和用户类型不提供修改，以保持借阅记录和借阅规则一致。
+   同一本书会汇总显示借阅数量；保存记录兼容旧版不带数量的 R 行。
+
+重要：编译命令必须同时包含四个 .cpp 文件；不要只编译 main.cpp，也不要把它们合并到一起。
+后续修改后重复第 4、5 步即可。中文显示异常时，将 VS Code 终端编码切换为 UTF-8。
+

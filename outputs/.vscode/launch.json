@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "调试图书馆系统",
+      "type": "cppdbg",
+      "request": "launch",
+      "preLaunchTask": "C++: build LibrarySystem",
+      "program": "${workspaceFolder}\\LibrarySystem_debug.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "E:\\BaiduNetdiskDownload\\w64devkit\\bin\\gdb.exe"
+    }
+  ]
+}
+
